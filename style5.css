@@ -36,7 +36,36 @@ body {
 .store-text {
     width: 55%;
     text-align: center;
-    color: #000000;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+/* Menu */
+
+nav {
+    text-align: right;
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: #111;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.store-text h1{
+    color: black;
+}
+h2{
+    color: black;
+}
+p{
+    color: black;
+}
+
+h3{
+    color: black;
 }
 /* Sponsors */
 

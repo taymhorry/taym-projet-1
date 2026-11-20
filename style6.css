@@ -17,6 +17,19 @@ body {
     margin: 30px auto;
     text-align: center;
 }
+/* Menu */
+
+nav {
+    text-align: right;
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: #111;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
 
 /* Main title */
 .shirts h1 {

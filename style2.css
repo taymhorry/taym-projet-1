@@ -95,3 +95,16 @@ button {
     font-size: 16px;
     font-weight: bold;
 }
+/* Menu */
+
+nav {
+    text-align: right;
+    margin-bottom: 40px;
+}
+
+nav a {
+    color: #111;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
