@@ -117,3 +117,97 @@ button {
     width: 100%;
     max-width: 550px;
 }
+
+
+/* ============ TÉLÉPHONE UNIQUEMENT ============ */
+
+@media (max-width: 768px) {
+
+    * {
+        box-sizing: border-box;
+    }
+
+    .page {
+        width: 100%;
+        margin: 0;
+        padding: 15px;
+    }
+
+    /* Menu centré */
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 18px;
+        margin-bottom: 20px;
+    }
+
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    /* Image en haut, puis le texte en dessous */
+    .contenu {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .gauche,
+    .droite {
+        width: 100%;
+    }
+
+    .gauche img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Titre + paragraphe + 2 boutons */
+    .droite {
+        padding: 20px 5px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 28px;
+        margin: 0 0 15px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .boutons {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .boutons a {
+        flex: 1;
+        max-width: 170px;
+    }
+
+    .boutons button {
+        width: 100%;
+        margin-right: 0;
+        padding: 14px 10px;
+    }
+
+    /* Footer : logos Taym x Samsung en bas */
+    .partenaires {
+        margin-top: 30px;
+        padding-top: 20px;
+        border-top: 1px solid #dde3ec;
+        text-align: center;
+    }
+
+    .partenaires img {
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+    }
+}
