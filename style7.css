@@ -10,6 +10,12 @@ body {
     background-color: #FFFFFF;
     font-family: Arial, sans-serif;
 }
+.page {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f5f7fa;
+}
 
 /* Shirts section */
 .shirts {

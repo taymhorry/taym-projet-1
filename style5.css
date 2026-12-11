@@ -1,7 +1,8 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    /* box-sizing: border-box; */
+    background-color: white;
 }
 
 body {
@@ -10,7 +11,12 @@ body {
     font-family: Arial, sans-serif;
 }
 
-
+.page {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #f5f7fa;
+}
 /* Store section */
 .store {
     display: flex;
@@ -33,13 +39,13 @@ body {
 }
 
 /* Store text */
-.store-text {
+/* .store-text {
     width: 55%;
     text-align: center;
     font-size: 18px;
     line-height: 1.6;
     color: #444;
-}
+} */
 /* Menu */
 
 nav {
@@ -54,7 +60,8 @@ nav a {
     font-weight: bold;
 }
 
-.store-text h1{
+
+/* .store-text h1{
     color: black;
 }
 h2{
@@ -66,7 +73,7 @@ p{
 
 h3{
     color: black;
-}
+} */
 /* Sponsors */
 
 .partenaires {
@@ -84,4 +91,44 @@ h3{
     width: 45%;
     height: auto;
     object-fit: contain;
+}
+
+/* Store text */
+.store-text {
+    width: 55%;
+    padding: 30px;
+    text-align: left;
+}
+
+/* Title */
+.store-text h1 {
+    font-size: 42px;
+    color: #111;
+}
+
+.store-text h1 span {
+    color: #1666e5;
+}
+
+/* Subtitle */
+.store-text h2 {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+    margin-top: 15px;
+}
+
+/* Paragraph */
+.store-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+    margin-top: 15px;
+}
+
+/* Products list */
+.store-text h3 {
+    font-size: 18px;
+    color: #444;
+    margin-top: 10px;
 }
